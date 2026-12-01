@@ -140,6 +140,23 @@ The project contains three versions of the dataset:
 - Final transformed CSV dataset.
 
 ---
+## 📊 Project Visualizations
+
+### 1. Correlation Heatmap
+![Correlation Heatmap](Images/Correlation_Heatmap.png)
+
+### 2. Monthly Sales Trend
+![Monthly Sales Trend](Images/Monthly_Sales_Trend_Distribution.png)
+
+### 3. Order Status Distribution
+![Order Status Distribution](Images/Order_Status_Distribution.png)
+
+### 4. Payment Method Distribution
+![Payment Method Distribution](Images/Payment_Method_Distribution.png)
+
+### 5. Product Category Distribution
+![Product Category Distribution](Images/Product_Category_Distribution.png)
+---
 
 ## 📓 Project Notebook
 
