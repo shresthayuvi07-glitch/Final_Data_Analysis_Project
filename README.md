@@ -168,6 +168,28 @@ You can explore the complete data analysis, including data cleaning, exploratory
 
 ---
 
+## 📜 Dataset Attribution and License
+
+**Original Dataset:** [Amazon Sales Dataset](https://www.kaggle.com/datasets/rohiteng/amazon-sales-dataset)
+
+**Dataset Creator:** rohiteng (Kaggle)
+
+**License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+
+This project uses a synthetic Amazon-style e-commerce sales dataset originally published on Kaggle by rohiteng. The dataset contains artificially generated transactions designed to simulate real-world online retail behavior.
+
+**Modifications Made:**
+- Selected the 2023 and 2024 transaction records for this project.
+- Performed data cleaning and validation.
+- Conducted exploratory data analysis (EDA).
+- Applied feature engineering and data transformations.
+- Prepared additional datasets for analysis.
+
+The original dataset is licensed under CC BY 4.0. Appropriate attribution is provided, and modifications have been made for this project.
+
+This project is an independent educational data analysis project and is not affiliated with or endorsed by Amazon or the original dataset creator.
+---
+
 ## 🚀 Conclusion
 
 This project demonstrates a structured data analysis workflow using Python, from raw dataset exploration to final data preparation.
