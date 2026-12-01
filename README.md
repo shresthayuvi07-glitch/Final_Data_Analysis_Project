@@ -158,11 +158,12 @@ The project contains three versions of the dataset:
 ![Product Category Distribution](Images/Product_Category_Distribution.png)
 ---
 
+
 ## 📓 Project Notebook
 
-The complete analysis, Python code, visualizations, explanations, and documentation are available here:
+You can explore the complete data analysis, including data cleaning, exploratory data analysis (EDA), feature engineering, categorical encoding, and numerical scaling, in the Jupyter Notebook below.
 
-[`Amazon_2023_2024_Data_Analysis.ipynb`](notebooks/Amazon_2023_2024_Data_Analysis.ipynb)
+[View Amazon 2023–2024 Sales Data Analysis Notebook](notebooks/Amazon_2023_2024_Sales_Data_Analysis.ipynb)
 
 ---
 
