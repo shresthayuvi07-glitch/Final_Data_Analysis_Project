@@ -177,6 +177,12 @@ It provides practical experience in data manipulation, data cleaning, explorator
 The project also highlights the importance of data quality, validation, and systematic preprocessing in preparing datasets for further analytical and machine learning applications.
 
 ---
+**Dataset Authenticity and Limitations**
+
+This project uses a synthetic Amazon-style e-commerce dataset obtained from Kaggle. The transactions are artificially generated to simulate real-world online retail behavior and do not represent actual Amazon customer transactions.
+
+The dataset does not include product cost or cost-of-goods-sold information. Therefore, profit and profit margin cannot be reliably calculated. This project focuses on sales performance, order trends, product categories, payment methods, and other available business metrics.
+---
 
 ## 👨‍💻 Author - Yubaraj Shrestha
 
