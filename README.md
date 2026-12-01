@@ -41,21 +41,20 @@ The primary objective is to transform raw sales data into a clean, structured, a
 ## 📂 Project Structure
 
 ```text
-Amazon-Sales-Data-Analysis/
+
+Final_Data_Analysis_Project/
 │
 ├── README.md
 │
+├── Data/
+│
+├── Images/
+│
 ├── notebooks/
-│   └── Amazon_2023_2024_Data_Analysis.ipynb
+│   └── Amazon_2023_2024_Sales_Data_Analysis.ipynb
 │
-├── data/
-│   ├── Amazon_2023_2024_original.csv
-│   ├── Amazon_2023_2024_clean.csv
-│   └── Amazon_2023_2024_transformed.csv
-│
-├── images/
-│
-└── docs/
+└── requirements.txt
+
 ```
 
 ---
