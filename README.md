@@ -140,6 +140,7 @@ The project contains three versions of the dataset:
 - Final transformed CSV dataset.
 
 ---
+
 ## 📊 Project Visualizations
 
 ### 1. Correlation Heatmap
@@ -156,6 +157,7 @@ The project contains three versions of the dataset:
 
 ### 5. Product Category Distribution
 ![Product Category Distribution](Images/Product_Category_Distribution.png)
+
 ---
 
 
