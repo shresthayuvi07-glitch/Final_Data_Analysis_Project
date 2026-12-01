@@ -1,0 +1,167 @@
+# 📊 Amazon 2023–2024 Data Analysis Project
+
+## 📌 Project Overview
+
+This project focuses on analyzing Amazon sales data from 2023 and 2024 using Python. It demonstrates an end-to-end data analysis workflow, including data exploration, data cleaning, exploratory data analysis (EDA), feature engineering, feature selection, categorical encoding, numerical scaling, and final data preparation.
+
+The primary objective is to transform raw sales data into a clean, structured, and analysis-ready dataset while identifying meaningful patterns and insights that can support business understanding and decision-making.
+
+---
+
+## 🎯 Project Objectives
+
+- Explore and understand the structure of the Amazon sales dataset.
+- Identify and handle missing values, duplicate records, and data inconsistencies.
+- Perform data cleaning and validation.
+- Conduct exploratory data analysis using statistical methods and visualizations.
+- Analyze sales trends, product categories, payment methods, and order patterns.
+- Create meaningful features through feature engineering.
+- Select relevant features for further analysis.
+- Apply One-Hot Encoding to selected categorical variables.
+- Apply Min-Max Scaling and Standardization to selected numerical variables.
+- Prepare and export cleaned and transformed datasets.
+
+---
+
+## 🛠️ Technologies and Libraries
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Google Colab | Development environment |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Feature encoding and numerical scaling |
+| GitHub | Project hosting and version control |
+
+---
+
+## 📂 Project Structure
+
+```text
+Amazon-Sales-Data-Analysis/
+│
+├── README.md
+│
+├── notebooks/
+│   └── Amazon_2023_2024_Data_Analysis.ipynb
+│
+├── data/
+│   ├── Amazon_2023_2024_original.csv
+│   ├── Amazon_2023_2024_clean.csv
+│   └── Amazon_2023_2024_transformed.csv
+│
+├── images/
+│
+└── docs/
+```
+
+---
+
+## 📁 Dataset Information
+
+The project contains three versions of the dataset:
+
+| Dataset | Description |
+|---|---|
+| Original Dataset | Raw dataset before data cleaning |
+| Clean Dataset | Dataset after cleaning and validation |
+| Transformed Dataset | Dataset after feature engineering and preprocessing |
+
+**Dataset Period:** 2023–2024
+
+**Original Dataset Size:** 39,966 records and 20 columns.
+
+---
+
+## 🔍 Project Workflow
+
+### 1. Data Exploration
+- Examining dataset structure, dimensions, and data types.
+- Generating descriptive statistics.
+- Identifying missing values and duplicate records.
+- Checking unique values and data inconsistencies.
+
+### 2. Data Cleaning and Validation
+- Handling missing values.
+- Identifying and removing duplicate records.
+- Detecting and treating outliers.
+- Validating data types and numerical values.
+- Checking financial calculations and product category consistency.
+
+### 3. Exploratory Data Analysis (EDA)
+- Descriptive statistical analysis.
+- Univariate analysis.
+- Categorical variable analysis.
+- Time-series analysis.
+- Bivariate analysis.
+- Correlation analysis.
+- Visual exploration of sales patterns and trends.
+
+### 4. Feature Engineering
+- Extracting useful date-based features.
+- Creating financial analysis features.
+- Calculating Gross Amount, Discount Amount, and Net Product Amount.
+
+### 5. Feature Selection
+- Examining dataset columns and data types.
+- Classifying numerical, categorical, descriptive, and identifier features.
+- Evaluating feature relevance for further analysis.
+
+### 6. Categorical Encoding
+- Selecting five categorical features.
+- Applying One-Hot Encoding.
+- Validating encoded values.
+- Verifying one active category per original feature.
+
+### 7. Numerical Scaling
+- Applying Min-Max Scaling.
+- Applying Standardization (Z-Score).
+- Comparing the results of both scaling methods.
+
+### 8. Final Data Preparation
+- Performing final data quality checks.
+- Saving and exporting the transformed dataset.
+- Verifying the exported CSV file.
+
+---
+
+## 📊 Key Project Outputs
+
+- Cleaned and validated dataset.
+- Exploratory data analysis visualizations.
+- Statistical summaries and business insights.
+- Engineered financial and date-based features.
+- One-Hot Encoded categorical features.
+- Min-Max scaled numerical dataset.
+- Standardized numerical dataset.
+- Final transformed CSV dataset.
+
+---
+
+## 📓 Project Notebook
+
+The complete analysis, Python code, visualizations, explanations, and documentation are available here:
+
+[`Amazon_2023_2024_Data_Analysis.ipynb`](notebooks/Amazon_2023_2024_Data_Analysis.ipynb)
+
+---
+
+## 🚀 Conclusion
+
+This project demonstrates a structured data analysis workflow using Python, from raw dataset exploration to final data preparation.
+
+It provides practical experience in data manipulation, data cleaning, exploratory analysis, feature engineering, categorical encoding, and numerical scaling.
+
+The project also highlights the importance of data quality, validation, and systematic preprocessing in preparing datasets for further analytical and machine learning applications.
+
+---
+
+## 👨‍💻 Author - Yubaraj Shrestha
+
+**Data Analysis Project | Amazon Dataset 2023–2024**
+
+*Developed using Python and Google Colab.*
+
